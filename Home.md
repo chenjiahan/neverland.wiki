@@ -2,7 +2,7 @@
 1. [数组去重](https://github.com/chenjiahan/neverland/wiki/%E6%95%B0%E7%BB%84%E5%8E%BB%E9%87%8D)
 2. [快速排序](https://github.com/chenjiahan/neverland/wiki/%E5%BF%AB%E9%80%9F%E6%8E%92%E5%BA%8F)
 3. 事件委托
-4. 模块化工具
+4. [模块化](https://github.com/chenjiahan/neverland/wiki/%E6%A8%A1%E5%9D%97%E5%8C%96)
 5. 继承
 
 ### 二. HTML
