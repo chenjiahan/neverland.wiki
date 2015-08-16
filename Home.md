@@ -11,7 +11,7 @@
 1. [BFC](https://github.com/chenjiahan/neverland/wiki/BFC)
 2. 圣杯布局
 3. 双飞翼布局
-4. IE6双边距
+4. [兼容性](https://github.com/chenjiahan/neverland/wiki/%E5%85%BC%E5%AE%B9%E6%80%A7)
 5. [选择器](https://github.com/chenjiahan/neverland/wiki/%E9%80%89%E6%8B%A9%E5%99%A8)
 
 ### 四. HTTP
